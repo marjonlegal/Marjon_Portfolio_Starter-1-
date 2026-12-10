@@ -82,3 +82,23 @@
 @media(max-width:900px){.work-grid{grid-template-columns:1fr 1fr}.work-card:last-child{grid-column:1/-1}.work-card:last-child .work-visual{min-height:210px}}
 @media(max-width:620px){.work-grid{grid-template-columns:1fr}.work-card:last-child{grid-column:auto}.work-disclaimer{display:block}.work-disclaimer p{margin-top:8px}.services-strip{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.work-card,.systems-points article{transition:none}.work-card:hover{transform:none}}
+
+
+/* Law firm administration and client operations section */
+.admin-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:28px;margin-top:42px;align-items:start}
+.admin-lead{background:var(--blue);color:#fff;padding:34px;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.admin-lead:before{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff35;border-radius:50%;right:-100px;top:-90px;box-shadow:0 0 0 28px #ffffff09,0 0 0 58px #ffffff08}
+.admin-lead>span{font-size:9px;letter-spacing:.15em;font-weight:800;position:relative}
+.admin-lead h3{font:700 clamp(28px,3vw,39px)/1.12 var(--display);letter-spacing:-.05em;margin:28px 0 15px;position:relative}
+.admin-lead h3 em{font-family:var(--serif);color:#ffb09d}
+.admin-lead p{font-size:13px;line-height:1.8;color:#dce3ff;margin:0;position:relative}
+.admin-points{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.admin-points article{display:flex;gap:13px;padding:16px 0;border-bottom:1px solid var(--line)}
+.admin-points article>b{font-size:10px;color:var(--coral);font-weight:800;padding-top:3px}
+.admin-points h3{font:700 14px/1.35 var(--display);margin:0 0 6px}
+.admin-points p{font-size:11px;line-height:1.7;color:var(--muted);margin:0}
+.admin-note{display:flex;gap:24px;align-items:center;margin-top:25px;padding:19px 23px;background:#eee8dd}
+.admin-note span{font-size:9px;letter-spacing:.15em;font-weight:800;color:var(--blue);white-space:nowrap}
+.admin-note p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+@media(max-width:900px){.admin-grid{grid-template-columns:1fr}.admin-lead{min-height:250px}}
+@media(max-width:620px){.admin-points{grid-template-columns:1fr}.admin-note{display:block}.admin-note p{margin-top:8px}}

@@ -34,3 +34,13 @@ FINAL PORTFOLIO ADDITIONS
 - Added a statement clarifying that these are self-directed portfolio demonstrations, not paid client projects.
 - Added a section describing services Marjon is open to supporting, including marketing coordination, content planning, lead follow-up, document formatting, project coordination, and workflow organization.
 - Added the Selected Work section to desktop and mobile navigation and scroll-reveal effects.
+
+
+LATEST UPDATE — LAW FIRM ADMINISTRATION & CLIENT OPERATIONS
+- Added a dedicated section covering email and inbox management, CRM management in CLIO and Lawmatics, billing capture in CLIO, consultation and conference-call scheduling, consultation recap emails, retainer coordination, new-client onboarding, client-file organization, and routine administrative status updates.
+- Expanded case-administration coverage to include monitoring court e-service notices, sharing court-issued documents and basic procedural updates as directed by the legal team, coordinating closing letters and final judgments/orders, and sending voluntary post-service feedback or review invitations.
+- Added basic website and portfolio setup, including GitHub Pages publishing support, as an area of service interest. This is positioned as basic website/portfolio support, not as an established client-project track record.
+- Clarified that case updates are administrative and based on court notices or information approved by the legal team; legal advice, interpretation, attorney decisions, and legal drafting remain with responsible legal professionals. Review requests invite honest, voluntary feedback and do not promise or pressure clients for a particular rating.
+
+INSTALL
+Replace the existing index.html, style.css, script.js, and README.txt in the repository root. Keep the existing assets folder and its portrait and resume files. Commit the changes and push origin.
