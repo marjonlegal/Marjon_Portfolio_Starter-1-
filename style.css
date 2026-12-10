@@ -125,3 +125,57 @@ section, .card, .panel, .experience-card, .skill-card, .project-card,
 .contact-card, .stat-card, .content-card {
   background-color: #FFFCF6;
 }
+
+
+
+/* Warm Cream background with confident Cobalt Blue and Coral accents */
+:root {
+  --bg: #F7F2E9;
+  --background: #F7F2E9;
+  --surface: #FFFCF6;
+  --card: #FFFCF6;
+  --text: #293344;
+  --muted: #687386;
+  --primary: #3157D5;
+  --accent: #F07861;
+}
+html, body {
+  background-color: #F7F2E9 !important;
+  background-image:
+    radial-gradient(ellipse at 8% 4%, rgba(49,87,213,.08), transparent 35%),
+    radial-gradient(ellipse at 92% 16%, rgba(240,120,97,.10), transparent 34%) !important;
+  color: #293344 !important;
+}
+body { background-color: #F7F2E9 !important; }
+a, .link, .nav-link, .active { color: #3157D5; }
+button, .button, .btn, .primary, .primary-button {
+  background-color: #3157D5;
+  color: #FFFFFF;
+  border-color: #3157D5;
+}
+button:hover, .button:hover, .btn:hover, .primary:hover, .primary-button:hover {
+  background-color: #2648BA;
+  border-color: #2648BA;
+}
+main, .main, .main-content, .content, .page-content {
+  background-color: transparent !important;
+}
+section, .card, .panel, .experience-card, .skill-card, .project-card,
+.contact-card, .stat-card, .content-card {
+  background-color: #FFFCF6;
+  border-color: rgba(49,87,213,.13);
+}
+
+
+/* Use Marjon's portrait as the compact sidebar brand mark */
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: block;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 2px #3157D5, 0 5px 14px rgba(41,51,68,.16);
+  background: #FFFCF6;
+}
